@@ -2,5 +2,8 @@ I bought a "CHUWI HiBox Smart Mini PC" with 4G of RAM, 64G or Storage, a Quad Co
 
 It runs Welcome to Ubuntu 17.04.
 
+```
+AuthzSVNAccessFile /etc/apache2/dav_svn.authz
+```
 
 
