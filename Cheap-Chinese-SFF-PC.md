@@ -2,6 +2,8 @@ I bought a "CHUWI HiBox Smart Mini PC" with 4G of RAM, 64G or Storage, a Quad Co
 
 It runs Welcome to Ubuntu 17.04.
 
+
+Pertinent section of `/etc/apache2/mods-enabled/dav_svn.conf`:
 ```
 <Location /svn>
 
