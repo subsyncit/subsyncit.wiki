@@ -3,7 +3,28 @@ I bought a "CHUWI HiBox Smart Mini PC" with 4G of RAM, 64G or Storage, a Quad Co
 It runs Welcome to Ubuntu 17.04.
 
 ```
-AuthzSVNAccessFile /etc/apache2/dav_svn.authz
+<Location /svn>
+
+  # Uncomment this to enable the repository
+  DAV svn
+
+  SVNAutoversioning               On
+  DavDepthInfinity on
+  SVNListParentPath on
+  #SVNCompressionLevel 0
+
+  SVNParentPath /path/to/my/svnParentDir
+
+  AuthType Basic
+  AuthName "Subversion Repository"
+  AuthUserFile /etc/apache2/dav_svn.passwd
+
+  AuthzSVNAccessFile /etc/apache2/dav_svn.authz
+
+  Require valid-user
+
+</Location>
 ```
+
 
 
