@@ -63,12 +63,16 @@ sudo perl -pi -e 's@^  #AuthzSVNAccessFile /etc/apache2/dav_svn.authz@  AuthzSVN
 # Some inserts
 sudo perl -pi -e 's/DAV svn/DAV svn\nDavDepthInfinity on\nSVNListParentPath on\nSVNAutoversioning on/' /etc/apache2/mods-enabled/dav_svn.conf
 ```
-Creating the first user:
+## Creating the first user:
 
 ```
 sudo htpasswd -c /etc/apache2/dav_svn.passwd <username>
 ```
 
+## A fairly generous permissions file for subversion 
 
+(everyone can change everything)
 
-
+```
+sudo sh -c 'echo "* = rw" > /etc/apache2/dav_svn.authz'
+```
