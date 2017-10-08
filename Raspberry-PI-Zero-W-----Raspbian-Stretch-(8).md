@@ -29,12 +29,11 @@ Pertinent section of `/etc/apache2/mods-enabled/dav_svn.conf`:
   # Uncomment this to enable the repository
   DAV svn
 
-  SVNAutoversioning               On
+  SVNAutoversioning On
   DavDepthInfinity on
   SVNListParentPath on
-  #SVNCompressionLevel 0
 
-  SVNParentPath /path/to/my/svnParentDir
+  SVNParentPath /var/lib/svn
 
   AuthType Basic
   AuthName "Subversion Repository"
