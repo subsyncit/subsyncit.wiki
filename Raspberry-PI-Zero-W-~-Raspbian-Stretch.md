@@ -5,6 +5,8 @@ Get 'NOOBS' from [the downloads folder on the raspberrypi.org site](https://www.
 
 SSH for Rasbian is not enabled by default, so you'll need to do all of that connected to a screen. Despite improvements to the 'first installation' workflow for Raspberry PIs it is not always smooth, and having a keyboard, mouse, USB hub and display can simply be easiest.
 
+This setup might be OK for a home/family situation. Most likely the running Subsyncit daemon(s) can't connect to a home deployed device while on the road, as you most likely would not have exposed it to the internet. But reconnection only when at home and only over WIFI is a choice that could be acceptable to many.
+
 ## Essential Installs
 
 ```
