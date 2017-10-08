@@ -52,7 +52,7 @@ Here are some Perl Scripts to effect the above changes:
 sudo perl -pi -e 's/^#<Location \/svn>/<Location \/svn>/' /etc/apache2/mods-enabled/dav_svn.conf
 sudo perl -pi -e 's@^#</Location>@</Location>@' /etc/apache2/mods-enabled/dav_svn.conf
 sudo perl -pi -e 's/^  #DAV svn/  DAV svn/' /etc/apache2/mods-enabled/dav_svn.conf
-sudo perl -pi -e 's@^  #SVNPath /var/lib/svn@  SVNPath /var/lib/svn@' /etc/apache2/mods-enabled/dav_svn.conf
+sudo perl -pi -e 's@^  #SVNParentPath /var/lib/svn@  SVNParentPath /var/lib/svn@' /etc/apache2/mods-enabled/dav_svn.conf
 sudo perl -pi -e 's/^  #AuthType Basic/  AuthType Basic/' /etc/apache2/mods-enabled/dav_svn.conf
 sudo perl -pi -e 's/^  #AuthName "Subversion Repository"/  AuthName "Subversion Repository"/' /etc/apache2/mods-enabled/dav_svn.conf
 sudo perl -pi -e 's@^  #AuthUserFile /etc/apache2/dav_svn.passwd@  AuthUserFile /etc/apache2/dav_svn.passwd@' /etc/apache2/mods-enabled/dav_svn.conf
