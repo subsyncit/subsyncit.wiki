@@ -25,24 +25,16 @@ Pertinent section of `/etc/apache2/mods-enabled/dav_svn.conf`:
 
 ```
 <Location /svn>
-
-  # Uncomment this to enable the repository
   DAV svn
-
   SVNAutoversioning On
   DavDepthInfinity on
   SVNListParentPath on
-
   SVNParentPath /var/lib/svn
-
   AuthType Basic
   AuthName "Subversion Repository"
   AuthUserFile /etc/apache2/dav_svn.passwd
-
   AuthzSVNAccessFile /etc/apache2/dav_svn.authz
-
   Require valid-user
-
 </Location>
 ```
 Here are some Perl Scripts to effect the above changes:
