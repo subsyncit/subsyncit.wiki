@@ -1,0 +1,52 @@
+I bought a "CHUWI HiBox Smart Mini PC" with 4G of RAM, 64G or Storage, a Quad Core Intel x5-Z8350 64bit CPU for $130. It came with Android 5.1 and Windows 10. I ended up blasting both off for Linux, attached a 4TB Seagate hard drive, and used it as my main testbed for Subsyncit development. 
+
+It runs Welcome to Ubuntu 17.04.
+
+## Essential Installs
+
+```
+sudo apt-get install subversion libapache2-mod-svn libsvn-dev
+a2enmod dav
+a2enmod dav_svn
+```
+
+## Hardening SSH Access
+
+```
+sudo sed -i 's|[#]*PasswordAuthentication no|PasswordAuthentication yes|g' /etc/ssh/sshd_config
+sudo sed -i 's|UsePAM no|UsePAM yes|g' /etc/ssh/sshd_config
+```
+
+## Subversion setup
+
+svnadmin create /media/paul/sg4t/svnParent/svnRepo1
+sudo chown -R www-data:www-data /media/paul/sg4t/svnParent
+sudo htpasswd -cm /etc/apache2/dav_svn.passwd admin
+
+Pertinent section of `/etc/apache2/mods-enabled/dav_svn.conf`:
+```
+<Location /svn>
+
+  # Uncomment this to enable the repository
+  DAV svn
+
+  SVNAutoversioning               On
+  DavDepthInfinity on
+  SVNListParentPath on
+  #SVNCompressionLevel 0
+
+  SVNParentPath /path/to/my/svnParentDir
+
+  AuthType Basic
+  AuthName "Subversion Repository"
+  AuthUserFile /etc/apache2/dav_svn.passwd
+
+  AuthzSVNAccessFile /etc/apache2/dav_svn.authz
+
+  Require valid-user
+
+</Location>
+```
+
+
+
