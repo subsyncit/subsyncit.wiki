@@ -57,6 +57,8 @@ sudo perl -pi -e 's/^  #AuthType Basic/  AuthType Basic/' /etc/apache2/mods-enab
 sudo perl -pi -e 's/^  #AuthName "Subversion Repository"/  AuthName "Subversion Repository"/' /etc/apache2/mods-enabled/dav_svn.conf
 sudo perl -pi -e 's@^  #AuthUserFile /etc/apache2/dav_svn.passwd@  AuthUserFile /etc/apache2/dav_svn.passwd@' /etc/apache2/mods-enabled/dav_svn.conf
 sudo perl -pi -e 's/^  #AuthType Basic/  AuthType Basic/' /etc/apache2/mods-enabled/dav_svn.conf
+sudo perl -pi -e 's/^    #<LimitExcept/    <LimitExcept/' /etc/apache2/mods-enabled/dav_svn.conf
+sudo perl -pi -e 's@^    #</LimitExcept@    </LimitExcept@' /etc/apache2/mods-enabled/dav_svn.conf
 sudo perl -pi -e 's/^    #Require valid-user/    Require valid-user/' /etc/apache2/mods-enabled/dav_svn.conf
 sudo perl -pi -e 's@^  #AuthzSVNAccessFile /etc/apache2/dav_svn.authz@  AuthzSVNAccessFile /etc/apache2/dav_svn.authz@' /etc/apache2/mods-enabled/dav_svn.conf
 # Some inserts
