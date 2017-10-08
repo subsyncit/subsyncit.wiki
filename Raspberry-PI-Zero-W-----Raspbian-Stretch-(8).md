@@ -74,3 +74,8 @@ sudo mkdir -p /var/lib/svn
 sudo svnadmin create /var/lib/svn/my_repo
 sudo chown -R www-data:www-data /var/lib/svn/
 ```
+# Linking Subsyncit to that
+
+The URL will be `http://<The_PIs_IP_Address>/svn/myrepo`
+
+Refer to 
