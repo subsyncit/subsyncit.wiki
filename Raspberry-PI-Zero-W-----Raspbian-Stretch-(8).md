@@ -1,5 +1,9 @@
-A Paspberry Pi 0 W ($10) is possibly the cheapest hardware platform for a Subversion install that suits Subsyncit.
+A Raspberry Pi 0 W is $10 and could be the cheapest hardware platform for a Subversion install that suits Subsyncit.
 For $80 there is a 200GB micro SD card to put in that. Rasbian Stretch is based on Debian 8, can use all of that space for decent Subversion server.
+
+Get 'NOOBS' from [the downloads folder](https://www.raspberrypi.org/downloads/raspbian/). If you have an SD Card bigger than 32GB, make sure it is formatted as `FAT` and not `exFAT`. Don't worry after first boot (and you choosing Rasbian Stretch Lite), it will be reformatted as a Linux file system and use all of the storage of the SD card.
+
+SSH for Rasbian is not enabled by default, so you'll need to do all of that connected to a screen. Despite improvements to the 'first installation' workflow for Raspberry PIs it is not always smooth, and having a keyboard, mouse, USB hub and display can simply be easiest.
 
 ## Essential Installs
 
