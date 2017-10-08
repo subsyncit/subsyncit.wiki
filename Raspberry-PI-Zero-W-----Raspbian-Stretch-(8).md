@@ -62,7 +62,7 @@ sudo perl -pi -e 's@^    #</LimitExcept@    </LimitExcept@' /etc/apache2/mods-en
 sudo perl -pi -e 's/^    #Require valid-user/    Require valid-user/' /etc/apache2/mods-enabled/dav_svn.conf
 sudo perl -pi -e 's@^  #AuthzSVNAccessFile /etc/apache2/dav_svn.authz@  AuthzSVNAccessFile /etc/apache2/dav_svn.authz@' /etc/apache2/mods-enabled/dav_svn.conf
 # Some inserts
-sudo perl -pi -e 's/DAV svn/DAV svn\nDavDepthInfinity on\nSVNListParentPath on\nSVNAutoversioning on/' /etc/apache2/mods-enabled/dav_svn.conf
+sudo perl -pi -e 's/DAV svn/DAV svn\n  DavDepthInfinity on\n  SVNAutoversioning on/' /etc/apache2/mods-enabled/dav_svn.conf
 ```
 ### Creating the first user:
 
