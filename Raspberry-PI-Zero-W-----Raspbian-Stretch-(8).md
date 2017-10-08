@@ -6,6 +6,7 @@ For $80 there is a 200GB micro SD card to put in that. Rasbian Stretch is based 
 ```
 sudo apt-get install subversion libapache2-mod-svn libsvn-dev apache2
 sudo a2enmod dav
+sudo a2enmod authz_svn
 sudo a2enmod dav_svn
 ```
 
