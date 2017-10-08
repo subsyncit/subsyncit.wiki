@@ -5,9 +5,9 @@ It runs Welcome to Ubuntu 17.04.
 ## Essential Installs
 
 ```
-sudo apt-get install subversion libapache2-mod-svn libsvn-dev
-a2enmod dav
-a2enmod dav_svn
+sudo apt-get install subversion libapache2-mod-svn libsvn-dev apache2
+sudo a2enmod dav
+sudo a2enmod dav_svn
 ```
 
 ## Hardening SSH Access
