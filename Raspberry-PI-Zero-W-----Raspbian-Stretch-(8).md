@@ -78,4 +78,4 @@ sudo chown -R www-data:www-data /var/lib/svn/
 
 The URL will be `http://<The_PIs_IP_Address>/svn/myrepo`
 
-Refer to 
+Refer to [CLIENT-SETUP](paul-hammant/subsyncit/blob/master/CLIENT-SETUP.md) for details on how to use that.
