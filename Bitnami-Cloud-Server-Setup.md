@@ -9,7 +9,7 @@ These are the settings you'll need ADD to change in Apache's .conf file to allow
 Here is a Perl oneliner that will do that for the Bitnami-Subversion image you can deploy to Amazon, Google Cloud or others:
 
 ```
-perl -pi -e 's/DAV svn/DAV svn\nDavDepthInfinity on\nSVNListParentPath on\nSVNAutoversioning on/' /opt/bitnami/apache2/conf/httpd.conf
+perl -pi -e 's/DAV svn/DAV svn\nDavDepthInfinity on\nSVNAutoversioning on/' /opt/bitnami/apache2/conf/httpd.conf
 ```
 
 Then do:
