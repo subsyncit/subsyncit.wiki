@@ -1,6 +1,5 @@
-I bought a "CHUWI HiBox Smart Mini PC" with 4G of RAM, 64G or Storage, a Quad Core Intel x5-Z8350 64bit CPU for $130. It came with Android 5.1 and Windows 10. I ended up blasting both off for Linux, attached a 4TB Seagate hard drive, and used it as my main testbed for Subsyncit development. 
-
-It runs Welcome to Ubuntu 17.04.
+A Paspberry Pi 0 W ($10) is possibly the cheapest hardware platform for a Subversion install that suits Subsyncit.
+For $80 there is a 200GB micro SD card to put in that. Rasbian Stretch is based on Debian 8, can use all of that space for decent Subversion server.
 
 ## Essential Installs
 
@@ -19,11 +18,10 @@ sudo sed -i 's|UsePAM no|UsePAM yes|g' /etc/ssh/sshd_config
 
 ## Subversion setup
 
-svnadmin create /media/paul/sg4t/svnParent/svnRepo1
-sudo chown -R www-data:www-data /media/paul/sg4t/svnParent
-sudo htpasswd -cm /etc/apache2/dav_svn.passwd admin
+### Apache/DAV configuration
 
 Pertinent section of `/etc/apache2/mods-enabled/dav_svn.conf`:
+
 ```
 <Location /svn>
 
@@ -63,16 +61,24 @@ sudo perl -pi -e 's@^  #AuthzSVNAccessFile /etc/apache2/dav_svn.authz@  AuthzSVN
 # Some inserts
 sudo perl -pi -e 's/DAV svn/DAV svn\nDavDepthInfinity on\nSVNListParentPath on\nSVNAutoversioning on/' /etc/apache2/mods-enabled/dav_svn.conf
 ```
-## Creating the first user:
+### Creating the first user:
 
 ```
 sudo htpasswd -c /etc/apache2/dav_svn.passwd <username>
 ```
 
-## A fairly generous permissions file for subversion 
+### A fairly generous permissions file for Subversion 
 
 (everyone can change everything)
 
 ```
 sudo sh -c 'echo "* = rw" > /etc/apache2/dav_svn.authz'
+```
+
+### Creation of the actual repo
+
+```
+sudo mkdir -p /var/lib/svn
+sudo svnadmin create /var/lib/svn/my_repo
+sudo chown -R www-data:www-data /var/lib/svn/
 ```
