@@ -1,5 +1,7 @@
 Details on their site - [Bitnami-Subversion](https://bitnami.com/stack/subversion)
 
+![image](https://user-images.githubusercontent.com/82182/31319270-1094605a-ac2e-11e7-8171-9a8002189324.png)
+
 # Apache2 settings
 
 These are the settings you'll need ADD to change in Apache's .conf file to allow Subsyncit modes of operation:
