@@ -1,4 +1,5 @@
 
+- [Subsyncit Client Setup](Subsyncit-Client-Setup)
 - [Subversion Server Setup](Subversion-Server-Setup)
 - &nbsp;&nbsp; [Bitnami Cloud Server Setup](Bitnami-Cloud-Server-Setup)
 - &nbsp;&nbsp; [Cheap Import SFF PC](Cheap-Import-SFF-PC)
