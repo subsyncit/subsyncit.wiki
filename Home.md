@@ -1,3 +1,3 @@
 
 - [Subversion Server Setup](Subversion-Server-Setup)
-- . [Bitnami Cloud Server Setup](Bitnami-Cloud-Server-Setup)
+- &nbsp;&nbsp; [Bitnami Cloud Server Setup](Bitnami-Cloud-Server-Setup)
