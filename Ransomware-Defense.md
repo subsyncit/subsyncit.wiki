@@ -2,9 +2,9 @@ Ransomware takes over your machine and encrypts many or most files that are like
 
 If you deploy a Subsyncit solution, you can use it as part of a defense against ransomware, if you follow a few rules.
 
-Rule 1: Set the Subversion Server up with a user ID that has a long password, and keep that password on paper somewhere rather than as a credential on your regular desktop/laptop (The Ransomware software cannot discover it), this includes perhaps **NOT** having PKI access to the backup machine over SSH.
+**Rule 1**: Set the Subversion Server up with a user ID that has a long password, and keep that password on paper somewhere rather than as a credential on your regular desktop/laptop (The Ransomware software cannot discover it), this includes perhaps **NOT** having PKI access to the backup machine over SSH.
 
-Rule 2: Set up a Subversion accounts (not a system account) to allow users to update content within Subversion using Subsyncit.
+**Rule 2**: Set up a Subversion accounts (not a system account) to allow users to update content within Subversion using Subsyncit.
 
 The malware can easily encrypt the contents of your valuable files, and Subsyncit itself may well start to synchronize that with the Subversion server.
 
