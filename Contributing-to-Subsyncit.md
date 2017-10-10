@@ -42,4 +42,5 @@ You can change `all` to the name of a single test method to run, if you want to 
 
 # Community
 
-Developers should congregate on the [subsyncit-dev mail list](https://groups.google.com/forum/#!forum/subsyncit-dev)
+* Developers should congregate on the [subsyncit-dev mail list](https://groups.google.com/forum/#!forum/subsyncit-dev)
+* Issues should be raised on [paul-hammant/subsyncit/issues (here on GitHub)](https://github.com/paul-hammant/subsyncit/issues)
