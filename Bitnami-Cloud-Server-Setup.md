@@ -54,3 +54,8 @@ and do the section [Enabling Commits Over HTTP(S)?](https://docs.bitnami.com/aws
 ```
 sudo chown -R daemon:subversion /opt/bitnami/repository
 ```
+# SSL
+
+Rather than use Amazon's SSL tech which would be free, I chose LetsEncrypt.
+
+There's instructions to work through via the [EFF's instructions pages](https://certbot.eff.org/all-instructions/)
