@@ -4,3 +4,4 @@
 - &nbsp;&nbsp; [Cheap Import SFF PC](Cheap-Import-SFF-PC)
 - &nbsp;&nbsp; [Dockerized Server](Dockerized-Server)
 - &nbsp;&nbsp; [Raspberry PI Zero W](Raspberry-PI-Zero-W)
+- [Contributing to Subsyncit](Contributing-to-Subsyncit)
