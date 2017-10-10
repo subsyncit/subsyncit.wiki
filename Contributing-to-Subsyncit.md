@@ -39,3 +39,7 @@ and implement the subversion `fsfs.conf` settings changes, as detailed above. Th
 to be run as `sudo`.
 
 You can change `all` to the name of a single test method to run, if you want to focus on one test.
+
+# Community
+
+Developers should congregate on the [subsyncit-dev mail list](https://groups.google.com/forum/#!forum/subsyncit-dev)
