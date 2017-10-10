@@ -6,3 +6,4 @@
 - &nbsp;&nbsp; [Dockerized Server](Dockerized-Server)
 - &nbsp;&nbsp; [Raspberry PI Zero W](Raspberry-PI-Zero-W)
 - [Contributing to Subsyncit](Contributing-to-Subsyncit)
+- [Ransomware Defense](Ransomware-Defense)
