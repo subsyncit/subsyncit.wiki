@@ -40,7 +40,11 @@ to be run as `sudo`.
 
 You can change `all` to the name of a single test method to run, if you want to focus on one test.
 
+# Contributions
+
+Contributions are welcome via the pull-request system. Please include a Contributor License Agreement (CLA) with the pull request, as detailed here: [/paul-hammant/subsyncit/blob/master/clas/template.md](https://github.com/paul-hammant/subsyncit/blob/master/clas/template.md).
+
 # Community
 
-* Developers should congregate on the [subsyncit-dev mail list](https://groups.google.com/forum/#!forum/subsyncit-dev)
+* Developers should congregate on the [subsyncit-dev mail list](https://groups.google.com/forum/#!forum/subsyncit-dev) if they feel a need to discuss something.
 * Issues should be raised on [paul-hammant/subsyncit/issues (here on GitHub)](https://github.com/paul-hammant/subsyncit/issues)
