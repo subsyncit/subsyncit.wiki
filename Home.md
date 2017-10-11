@@ -1,3 +1,5 @@
+<p align="center"><img src="https://user-images.githubusercontent.com/82182/31454859-dbf012c8-ae84-11e7-8823-ff52c98d12b7.png"/> Wiki</p>
+
 
 - [Subsyncit Client Setup](Subsyncit-Client-Setup)
 - [Subversion Server Setup](Subversion-Server-Setup)
