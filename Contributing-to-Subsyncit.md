@@ -1,7 +1,7 @@
 Python3 is required, as well as some `pip3` installed modules:
 
 ```
-pip3 install requests watchdog tinydb sh glob2 decorator boltons
+pip3 install requests watchdog tinydb sh glob2 decorator boltons docker
 ```
 
 Note:
