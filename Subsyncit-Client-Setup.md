@@ -30,10 +30,9 @@ python3 subsyncit.py <url-of-subversion-root> <path-to-local-directory-we-want-t
 python3 subsyncit.py https://s.paulhammant.com/subversion/demo <DIR> mark --passwd extff6sh
 ```
 
-^ Make a directory to sync to, and replace <DIR> above with the path to that directory (fully qualified or relative).
+Make a directory to sync to, and replace <DIR> above with the path to that directory (fully qualified or relative).
 
-User 'Mark' only has read access, but Subsyncit will bring down two 'Project Gutenberg' ebooks, then keep checking every 30 seconds in case
-something else is added to the demo/ folder.
+User 'Mark' only has read access, but Subsyncit will bring down **two** 'Project Gutenberg' ebooks, then keep checking every 30 seconds in case something else is added to the demo/ folder.
 
 You can do a conventional svn checkout too:
 
