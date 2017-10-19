@@ -17,7 +17,8 @@ perl -pi -e 's/DAV svn/DAV svn\nAuthType Basic\nAuthName "Subversion repository"
 # Creating users
 
 ```
-sudo /opt/bitnami/apache2/bin/htpasswd -c /opt/bitnami/repository/users <username>
+# via docker exec 
+htpasswd -c /opt/bitnami/repository/users <username>
 ```
 
 You will be prompted to choose a password. Also change `-c` to `-m` for second and subsequent invocations, as the former overwrites the file.
