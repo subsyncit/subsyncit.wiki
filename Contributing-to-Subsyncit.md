@@ -21,7 +21,8 @@ Integration tests need you to have Docker fully installed, as they use a dockeri
 In the checkout directory, run:
 
 ```
-sudo python integration_tests_of_sync_operations.py all <size-of-big-file>
+# from the checkout directory
+sudo python tests/integration_tests_of_sync_operations.py all <size-of-big-file>
 ```
 
 `<size-of-big-file>` is a number of megabytes and allows for a crude performance test, in the
