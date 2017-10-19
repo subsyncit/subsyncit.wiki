@@ -1,6 +1,14 @@
 # Installing Subsyncit on a client computer
 
-Python3 is required, as well as some `pip3` installed modules:
+Python3 is required, as well as some `pip3` installed packages, and some OS-level packages that they need.
+
+## OS installs.
+
+Watchdog needs some things installed on the Mac - XCode for one (make sure to launch it after downloading, and click through the license agreement). You can uninstall XCode after watchdog is installed.
+
+[Watchdog installation (from their product page)](http://pythonhosted.org/watchdog/installation.html)
+
+## Python packages
 
 ```
 pip3 install requests watchdog tinydb boltons
@@ -16,7 +24,7 @@ There's only one Python script needed: `subsyncit.py`. Well, other than those pi
 python3 subsyncit.py <url-of-subversion-root> <path-to-local-directory-we-want-to-sync-to> <svn-user-name>
 ```
 
-**You will be prompted to securely enter the applicable's user's Subversion password**.
+**You will be prompted to securely enter the applicable user's Subversion password**.
 
 ### Optional parameters
 
