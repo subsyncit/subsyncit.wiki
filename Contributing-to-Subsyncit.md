@@ -27,7 +27,7 @@ sudo python tests/integration_tests_of_sync_operations.py all <size-of-big-file>
 
 `<size-of-big-file>` is a number of megabytes and allows for a crude performance test, in the
 `test_a_partially_downloaded_big_file_recovers` test. I run with '512' but if you machine is really 
-fast and the "big files" test fails, then make it 1024 or higher.
+fast and the **that** test fails, then make it 1024 or higher.
 
 The test suite (even for one test only), when run, delete and recreate the integrationTests folder on that dockerized subversion server, but at the end of the test run, it leaves the server running: http://localhost:8099/svn/testrepo so that you can inspect the results.
 
