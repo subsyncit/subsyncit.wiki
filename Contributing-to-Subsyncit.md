@@ -16,27 +16,19 @@ Same as for [Client setup](CLIENT-SETUP.md)
 
 # Running the integration tests
 
-Integration tests can only run these on the same server as the Subversion and Apache installs as it
-runs subversion admin operations, too.
-
-You wll already have setup the Subversion+Apache server (as [described here](SERVER-SETUP)).
+Integration tests need you to have Docker fully installed, as they use a dockerized Subversion/Apache for as the target for testing.
 
 In the checkout directory, run:
 
 ```
-sudo python integration_tests_of_sync_operations.py all <URL> <user> <root-of-repo-in-filesystem> <size-of-big-file>
+sudo python integration_tests_of_sync_operations.py all <size-of-big-file>
 ```
 
-The URL is to the `svnParent` directory that the test will make a `unitTests` folder in. The user
-will be an account that can read and write to that repo. You'll be prompted to enter the password
-for the subversion account. The sudo and subversion password pay be different of course.
-
 `<size-of-big-file>` is a number of megabytes and allows for a crude performance test, in the
-`test_a_partially_downloaded_big_file_recovers` test. I run with '128'
+`test_a_partially_downloaded_big_file_recovers` test. I run with '512' but if you machine is really 
+fast and the "big files" test fails, then make it 1024 or higher.
 
-The tests, when running, delete and recreate the `integrationTests` folder on the subversion server,
-and implement the subversion `fsfs.conf` settings changes, as detailed above. That is why they need
-to be run as `sudo`.
+The test suite (even for one test only), when run, delete and recreate the integrationTests folder on that dockerized subversion server, but at the end of the test run, it leaves the server running: http://localhost:8099/svn/testrepo so that you can inspect the results.
 
 You can change `all` to the name of a single test method to run, if you want to focus on one test.
 
@@ -46,5 +38,5 @@ Contributions are welcome via the pull-request system. Please include a Contribu
 
 # Community
 
-* Developers should congregate on the [subsyncit-dev mail list](https://groups.google.com/forum/#!forum/subsyncit-dev) if they feel a need to discuss something.
+* Developers should congregate on the [subsyncit-dev email list](https://groups.google.com/forum/#!forum/subsyncit-dev) if they feel a need to discuss something.
 * Issues should be raised on [paul-hammant/subsyncit/issues (here on GitHub)](https://github.com/paul-hammant/subsyncit/issues)
