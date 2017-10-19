@@ -12,7 +12,7 @@ Note:
 
 # Running Subsyncit in developer mode
 
-Same as for [Client setup](CLIENT-SETUP.md)
+Same as for [Client setup](Subsyncit-Client-Setup.md)
 
 # Running the integration tests
 
