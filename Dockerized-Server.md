@@ -1,4 +1,4 @@
-Here's a [Docker version of Subversion and Apache2 with the right config](https://github.com/paul-hammant/alpine-svn-dav)
+Here's a [Docker version of Subversion and Apache2 with the right config](https://github.com/subsyncit/alpine-svn-dav)
 
 This has the right settings for Apache2 and subversion but no individual users by default. It is also basic port-80 Apache rather than with SSL (port 443). Maybe it's worth having a Lets-Encrypt setup too (TODO).
 
