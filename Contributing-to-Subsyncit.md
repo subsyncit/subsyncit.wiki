@@ -41,6 +41,12 @@ You can change `all` to the name of a single test method to run if you want to f
 
 You can omit both arguments to accept defaults (all and 512) or have both.
 
+If you've finished running tests for Subsyncit for the day, given the Svn/Apache is "up" on a known port with a known user/password:
+
+```
+docker kill subsyncitTests
+```
+
 # Contributions
 
 Contributions are welcome via the pull-request system. Please include a Contributor License Agreement (CLA) with the pull request, as detailed here: [/paul-hammant/subsyncit/blob/master/clas/template.md](https://github.com/paul-hammant/subsyncit/blob/master/clas/template.md).
