@@ -22,26 +22,17 @@ In the checkout directory, run:
 
 ```
 # from the checkout directory
-python tests/integration_tests_of_sync_operations.py all <size-of-big-file>
-
-# or 
-python tests/integration_tests_of_sync_operations.py
-
-# or 
-python tests/integration_tests_of_sync_operations.py <test_function_name> <size_of_big_file>
+python tests/integration_tests_of_sync_operations.py --big 512 --killc --test all
 ```
 
-`<size_of_big_file>` is a number of megabytes and allows for a crude performance test, in the
-`test_a_partially_downloaded_big_file_recovers` test. I run with '512' but if your machine is really 
+`--big` is an argument that allows the number of megabytes used in test about recovering from a partial file download (test_a_partially_downloaded_big_file_recovers). The default is '512' but if your machine is really 
 fast and the **that** test fails, then make it 1024 or higher.
 
-The test suite (even for one test only), when run, delete and recreate the integrationTests folder on that dockerized subversion server, but at the end of the test run, it leaves the server running: http://localhost:8099/svn/testrepo so that you can inspect the results.
+The test suite (even for one test only), when run, delete and recreate the integrationTests folder on that dockerized subversion server, but at the end of the test run, it leaves the server running: http://localhost:8099/svn/testrepo so that you can inspect the results. Unless you specify the `--killc` option (which adds a second or two to the tests).
 
-You can change `all` to the name of a single test method to run if you want to focus on one test.
+`--test` allows you specify the name of a single test method to run if you want to focus on one test. 'all' is the default for that and you don't have to specify `--test` at all.
 
-You can omit both arguments to accept defaults (all and 512) or have both.
-
-If you've finished running tests for Subsyncit for the day, given the Svn/Apache is "up" on a known port with a known user/password:
+If you've finished running tests for Subsyncit for the day and you have not done a `--killc`, be aware that Svn/Apache is "up" on a known port with a known user/password (that docker container). You may want to stop or kill the container:
 
 ```
 docker kill subsyncitTests
