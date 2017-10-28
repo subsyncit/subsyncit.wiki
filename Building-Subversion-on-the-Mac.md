@@ -6,6 +6,8 @@ You'll have to [install Homebrew](https://homebrew.sh) first.
 
 ```
 svn co http://svn.apache.org/repos/asf/subversion/trunk subversion
+# or...
+# git svn clone -r HEAD http://svn.apache.org/repos/asf/subversion/trunk subversion
 cd subversion
 brew install libtool apr apr-util
 ```
