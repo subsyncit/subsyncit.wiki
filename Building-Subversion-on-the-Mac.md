@@ -35,5 +35,5 @@ After that, `make` should work.
 make
 ```
 
-The resulting binaries are in `subversion/svn/`.
+The resulting binaries are in `subversion/svn/`, `subversion/svnadmin/` etc.
 
