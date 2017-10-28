@@ -17,7 +17,7 @@ cp /usr/local/Cellar/libtool/2.4.6_1/share/libtool/build-aux/config.sub build/
 
 Then some config work to before running make (overwrite the version numbers for apr and apr-util):
 
-``
+```
 autogen.sh
 autoconf
 ./configure --build=x86_64 --prefix=/usr/local --with-zlib --with-apr=/usr/local/Cellar/apr/1.6.3/ --with-apr-util=/usr/local/Cellar/apr-util/1.6.1/
