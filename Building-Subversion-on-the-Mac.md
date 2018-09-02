@@ -5,9 +5,12 @@ You'll have to [install Homebrew](https://homebrew.sh) first.
 ## To build on the Mac, here goes:
 
 ```
-svn co http://svn.apache.org/repos/asf/subversion/trunk subversion
-# or...
-# git svn clone -r HEAD http://svn.apache.org/repos/asf/subversion/trunk subversion
+svn co https://svn.apache.org/repos/asf/subversion/trunk subversion
+# or ...
+# git svn clone -r HEAD https://svn.apache.org/repos/asf/subversion/trunk subversion
+# or ...
+# git clone https://github.com/apache/subversion.git --depth 1
+
 cd subversion
 brew install libtool apr apr-util
 ```
