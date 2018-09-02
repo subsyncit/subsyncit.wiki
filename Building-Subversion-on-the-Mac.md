@@ -25,7 +25,7 @@ Then some config work to before running make (overwrite the version numbers for 
 ```
 autogen.sh
 autoconf
-./configure --build=x86_64 --prefix=/usr/local --with-zlib --with-apr=/usr/local/Cellar/apr/1.6.3/ --with-apr-util=/usr/local/Cellar/apr-util/1.6.1/
+./configure --build=x86_64 --prefix=/usr/local --with-zlib --with-apr=/usr/local/Cellar/apr/1.6.3/ --with-apr-util=/usr/local/Cellar/apr-util/1.6.1_1/
 ```
 
 After that, there's a missing `libtool` wrapper script:
