@@ -28,12 +28,13 @@ autoconf
 ./configure --build=x86_64 --prefix=/usr/local --with-zlib --with-apr=/usr/local/Cellar/apr/1.6.3/ --with-apr-util=/usr/local/Cellar/apr-util/1.6.1_1/
 ```
 
-After that, there's a missing `libtool` wrapper script:
+After that, there may be a missing `libtool` wrapper script, so do a `ls libtool` first. If it is missing, create it like so:
 
 ```
 printf '#!/bin/sh\n\n/usr/local/bin/glibtool "$@"' > libtool
 chmod +x libtool
 ```
+
 After that, `make` should work.
 
 ```
